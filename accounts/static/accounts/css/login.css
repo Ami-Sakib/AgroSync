@@ -1,0 +1,180 @@
+
+/* =========================
+   AgroSync Login Page
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e8f1e7, #f4f7f2);
+    min-height: 100vh;
+}
+
+/* Main Container */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+/* Login Card */
+
+.login-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(24, 61, 43, 0.12);
+}
+
+/* Brand */
+
+.login-brand {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-brand h1 {
+    color: #245638;
+    font-size: 32px;
+    font-weight: 750;
+    margin-bottom: 7px;
+}
+
+.login-brand p {
+    color: #849187;
+    font-size: 12px;
+}
+
+/* Heading */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-heading h2 {
+    color: #263d2e;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.login-heading p {
+    color: #879188;
+    font-size: 13px;
+}
+
+/* Form */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #34483a;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dce5dc;
+    background: #f8faf7;
+    padding: 13px 15px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.input-box:focus-within {
+    border-color: #438052;
+    box-shadow: 0 0 0 3px rgba(67, 128, 82, 0.10);
+}
+
+.input-box i {
+    color: #64836a;
+    font-size: 17px;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #263d2e;
+    font-size: 13px;
+}
+
+.input-box input::placeholder {
+    color: #a4aea5;
+}
+
+/* Login Button */
+
+.login-button {
+    width: 100%;
+    border: none;
+    background: #245638;
+    color: white;
+    padding: 14px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #183d2b;
+}
+
+.login-button i {
+    margin-left: 8px;
+}
+
+/* Footer */
+
+.login-footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0ed;
+}
+
+.login-footer p {
+    color: #438052;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.login-footer small {
+    color: #a0aaa1;
+    font-size: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .login-brand h1 {
+        font-size: 27px;
+    }
+}
